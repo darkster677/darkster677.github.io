@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.darkster677.twa",
+        "sha256_cert_fingerprints": ["15:C7:1D:34:E9:D9:9F:4F:FC:81:3F:E7:08:64:B2:D6:4F:1D:A1:AE:68:C8:D8:68:F1:BB:44:FC:80:85:7F:3C"]
+      }
+    }]
